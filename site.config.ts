@@ -13,7 +13,7 @@ export const site: SiteConfig = {
     colors: { accent: "#d8b392" },
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: true,
+  showNameWithLogo: false,
 
   hero: {
     eyebrow: "Catering in Milton",
